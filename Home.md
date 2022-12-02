@@ -25,7 +25,7 @@ Sanofi - Chinese Academy of Sciences, Shanghai Institute of life science, outsta
 Associate Editor (2022-), Frontiers in Ecology and Evolution
 Review Editor (2022-), Frontiers in Plant Science
 Ad hoc reviewer for Molecular Biology and Evolution, BMC Biology, Clinical and Translational Medicine, Tree physiology, Journal of Genetics, Frontiers in Plant Science, Forestry Research, Journal of Plant Interactions
-# PUBLICATIONS (Web of Science citations: 807, H-index 17 as of 11/2022) (†Equal contribution; *Corresponding author)
+# PUBLICATIONS (†Equal contribution; *Corresponding author)
 1.	Guo L†, Wang S†, Nie Y†, Shen Y, Ye X, Wu W*. Convergent evolution of AP2/ERF III and IX subfamilies recurrently through polyploidization and tandem duplication in eudicot adaptation to paleoenvironmental changes. Plant Commun 2022. 3(6):100420
 2.	Nie Y†, Guo L†, Cui F†, Shen Y, Ye X, Deng D, Wang S*, Zhu J*, Wu W*. Innovations and Stepwise Evolution of CBFs/DREB1s and Their Regulatory Networks in Angiosperms. J Integr Plant Biol 2022. 64(11):2111-2125
 3.	Ye X†, Wang S†, Zhao X, Gao N, Wang Y, Yang Y, Wu E, Jiang C, Cheng Y, Wu W*, Liu S*. Role of lncRNAs in cis- and trans-regulatory responses to salt in Populus trichocarpa. Plant J 2022, 110(4): 978-993.
