@@ -64,4 +64,4 @@ Ad hoc reviewer for Molecular Biology and Evolution, BMC Biology, Clinical and T
 35.	Li L, Guo Y, Wu W, Shi Y, Cheng J, Tao S. A comparison and evaluation of five biclustering algorithms by quantifying goodness of biclusters for gene expression data. Biodata Min 2012, 5(1): 8.
 36.	Marsch-Martínez N, Wu W, de Folter S. The MADS symphonies of transcriptional regulation. Front Plant Sci 2011, 2: 26.
 
-![withMyD](https://user-images.githubusercontent.com/22436936/205202844-e44697a2-58df-4945-8b00-cf4af1421863.jpg)
+![withMyD](https://user-images.githubusercontent.com/22436936/205202844-e44697a2-58df-4945-8b00-cf4af1421863.jpg=100x100)
