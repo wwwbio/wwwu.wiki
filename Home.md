@@ -1,29 +1,46 @@
-# Wenwu "Walden" Wu <img src="https://user-images.githubusercontent.com/22436936/205202844-e44697a2-58df-4945-8b00-cf4af1421863.jpg" width="20%" ></img>
+# Wenwu "Walden" Wu <img src="https://user-images.githubusercontent.com/22436936/205205307-0da689cf-f39e-4177-8b49-faeeda8d695c.jpg#pic_center" width="8%" ></img>
+
 State Key Laboratory of Subtropical Silviculture, Zhejiang A&F University
+
 S204 Zhineng Building, No. 666 Wusu Street, Lin'an, Hangzhou 311300, China
-Email: [wwwu@zafu.edu.cn](mailto:wwwu@zafu.edu.cn); Phone: 086-0571-6380-1232
+
+Email: [wwwu@zafu.edu.cn](mailto:wwwu@zafu.edu.cn); Phone: 086-0571-6380-1232 
 
 # RESEARCH INTERESTS
 My lab focuses on adaptive evolution of angiosperms toward abiotic stresses, drought, salt, cold, and rising temperatures. Most of my effort has been concentrating to employ phylogenomics, phylotranscriptomics, and regulatory maps to reveal cis- and trans-regulatory evolution underlying phenotypic variations involved in abiotic stresses and validate their functional roles and molecular mechanisms by genetic and biochemical experiments.
 
 # EDUCATION
 2007-2012	Ph.D. in Bioinformatics, Northwest A&F University, Shaanxi, China. Advisor: Dr. Shiheng Tao
+
 2010-2011	  Joint Ph.D. program, Institute of Botany, Chinese Academy of Sciences, Beijing, China. Advisors: Dr. Hongzhi Kong
+
 2003-2007	B.S. in Biotechnology, Northwest A&F University, Shaanxi, China.
+
 # EMPLOYMENT
 2017-      	Professor, Zhejiang A&F University, Hangzhou, China
+
 2016-2017	  Associate Professor, Zhejiang A&F University, Hangzhou, China
+
 2014-2016	Associate Professor, Shanghai Center for Plant Stress Biology, Chinese Academy of Sciences, Shanghai, China
+
 2012-2014	Postdoctoral Fellow, Institute for Nutritional Sciences, Chinese Academy of Sciences, Shanghai, China. Advisor: Dr. Ying Feng
+
 # AWARDS AND HONORS
 The Scholarship Award for Excellent Doctoral Student Granted by Ministry of Education, China, 2010, ¥30000 (Among >50,000 candidate doctors in China starting in 2009, 695 won the award)
+
 Outstanding Graduate Student Award, Northwest A & F University, 2009-2010
+
 Outstanding Thesis Award, Northwest A & F University, 2010
+
 Sanofi - Chinese Academy of Sciences, Shanghai Institute of life science, outstanding young talent award, €4000, 2013
+
 # PROFESSIONAL SERVICES
 Associate Editor (2022-), Frontiers in Ecology and Evolution
+
 Review Editor (2022-), Frontiers in Plant Science
+
 Ad hoc reviewer for Molecular Biology and Evolution, BMC Biology, Clinical and Translational Medicine, Tree physiology, Journal of Genetics, Frontiers in Plant Science, Forestry Research, Journal of Plant Interactions
+
 # PUBLICATIONS (†Equal contribution; *Corresponding author)
 1.	Guo L†, Wang S†, Nie Y†, Shen Y, Ye X, Wu W*. Convergent evolution of AP2/ERF III and IX subfamilies recurrently through polyploidization and tandem duplication in eudicot adaptation to paleoenvironmental changes. Plant Commun 2022. 3(6):100420
 2.	Nie Y†, Guo L†, Cui F†, Shen Y, Ye X, Deng D, Wang S*, Zhu J*, Wu W*. Innovations and Stepwise Evolution of CBFs/DREB1s and Their Regulatory Networks in Angiosperms. J Integr Plant Biol 2022. 64(11):2111-2125
