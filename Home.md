@@ -43,7 +43,7 @@ Ad hoc reviewer for Molecular Biology and Evolution, BMC Biology, Clinical and T
 
 # PUBLICATIONS (†Equal contribution; *Corresponding author)
 
-1.	Wang S†, Shen Y†, Deng D†, Guo L, Zhang Y, Nie Y, Du Y, Zhao X, Ye X, Huang J, Huang H*, Zhu J-K*, Wu W* (2023). Orthogroup and phylotranscriptomic analyses identify transcription factors involved in plant cold response: a case study of Arabidopsis BBX29. PLANT COMMUN, 100684.
+1.	Wang S†, Shen Y†, Deng D†, Guo L, Zhang Y, Nie Y, Du Y, Zhao X, Ye X, Huang J, Huang H*, Zhu J-K*, Wu W* (2023). Orthogroup and phylotranscriptomic analyses identify transcription factors involved in plant cold response: a case study of Arabidopsis BBX29. Plant Commun, 100684.
 2.	Wang S†, Zhang Y†, Ye X†, Shen Y, H Zhao, X Guo, Cao L, Du Y and Wu W* (2023). A phylotranscriptomic dataset of angiosperm species under cold stress. SCI DATA 10, 399.
 3.	Guo L†, Xu Z†, Wang S, Nie Y, Ye X, Jin X*, Zhu J*, and Wu W* (2023). Integrative multi-omics analysis of three early diverged rosid species reveals an ancient hierarchical cold-responsive regulatory network. PHYSIOL PLANTARUM, e13892.
 4.	Guo L†, Wang S†, Nie Y†, Shen Y, Ye X, Wu W*. Convergent evolution of AP2/ERF III and IX subfamilies recurrently through polyploidization and tandem duplication in eudicot adaptation to paleoenvironmental changes. Plant Commun 2022. 3(6):100420
