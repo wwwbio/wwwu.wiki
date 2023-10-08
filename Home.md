@@ -35,7 +35,7 @@ Outstanding Thesis Award, Northwest A & F University, 2010
 Sanofi - Chinese Academy of Sciences, Shanghai Institute of life science, outstanding young talent award, €4000, 2013
 
 # PROFESSIONAL SERVICES
-Associate Editor (2022-), Frontiers in Ecology and Evolution
+Associate Editor (2022-), Frontiers in Ecology and Evolution; BMC Plant Biology
 
 Review Editor (2022-), Frontiers in Plant Science
 
